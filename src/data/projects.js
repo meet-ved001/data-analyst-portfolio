@@ -30,7 +30,7 @@ export const projects = [
     'Review pricing strategy for the 39 premium products (above $1,000) to ensure margin targets are met',
   ],
   tools: ['SQL Server', 'SSMS', 'T-SQL', 'Power Query', 'Excel'],
-  github: 'https://github.com/meet-ved001/sql-data-analytics-project',
+  github: 'https://github.com/meet-ved001/datawarehouse-analytics-sql',
   demo: null,
 },
   {
