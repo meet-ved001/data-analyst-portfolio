@@ -1,6 +1,40 @@
 export const projects = [
   {
-    id: 1,
+  id: 1,
+  title: 'SQL Data Analytics Project',
+  subtitle: 'T-SQL | Star Schema Data Warehouse',
+  category: ['SQL', 'Data Analytics'],
+  featured: true,
+  tags: ['T-SQL', 'SQL Server', 'Window Functions', 'CTEs', 'SSMS'],
+  emoji: '🗄️',
+  color: 'from-blue-500 to-indigo-700',
+  description: 'End-to-end SQL analytics project built on a star-schema data warehouse in SQL Server — covering exploratory analysis, time-series trends, year-over-year performance, and two reusable reporting views with advanced T-SQL window functions and CTEs.',
+  problem: 'Business stakeholders had no structured way to track product performance over time, segment customers by value, or understand which categories drove the most revenue.',
+  dataset: 'Custom-built DataWarehouseAnalytics database with a central fact_sales table joined to dim_customers and dim_products dimension tables.',
+  methodology: [
+    'Designed and loaded a star-schema data warehouse using BULK INSERT from CSV flat files',
+    'Performed database and dimension exploration to validate data quality and date ranges',
+    'Built change-over-time and cumulative analyses using SUM() OVER() and AVG() OVER() window functions',
+    'Developed year-over-year performance analysis using LAG() and PARTITION BY per product',
+    'Segmented customers (VIP / Regular / New) and products (High / Mid / Low performer) using CASE WHEN logic',
+    'Created two production-ready SQL Views — gold.report_customers and gold.report_products — as reusable reporting objects',
+  ],
+  insights: [
+    'Cumulative revenue reached $29.3M by 2014, with moving average price declining from $3,101 to $1,668 — volume grew faster than price',
+    'Top customers are predominantly 50+ years old, classified as VIP, with average order values around $2,700',
+    'Over 110 products priced below $100 — the largest cost segment — indicating a budget-heavy product portfolio',
+  ],
+  recommendations: [
+    'Target VIP customers with a loyalty retention program to protect high-LTV accounts',
+    'Investigate Q3 seasonal dip identified in change-over-time analysis and align promotions accordingly',
+    'Review pricing strategy for the 39 premium products (above $1,000) to ensure margin targets are met',
+  ],
+  tools: ['SQL Server', 'SSMS', 'T-SQL', 'Power Query', 'Excel'],
+  github: 'https://github.com/meet-ved001/sql-data-analytics-project',
+  demo: null,
+},
+  {
+    id: 2,
     title: 'Canadian Retail Sales Intelligence',
     subtitle: 'KPI Analysis | Statistics Canada Dataset',
     category: ['Python', 'Visualization', 'SQL'],
@@ -19,7 +53,7 @@ export const projects = [
     demo: null,
   },
   {
-    id: 2,
+    id: 3,
     title: 'Sales Performance Dashboard',
     subtitle: 'Power BI | End-to-End Business Intelligence',
     category: ['Power BI', 'SQL'],
@@ -38,7 +72,7 @@ export const projects = [
     demo: null,
   },
   {
-    id: 3,
+    id: 4,
     title: 'Python ETL & Data Cleaning Pipeline',
     subtitle: 'Data Engineering | Automation | Pandas',
     category: ['Python', 'SQL'],
@@ -57,7 +91,7 @@ export const projects = [
     demo: null,
   },
   {
-  "id": 4,
+  "id": 5,
   "title": "AI Marketing Email Generator",
   "subtitle": "FastAPI · LangChain · OpenAI GPT · SQLite",
   "category": ["Python"],
@@ -92,7 +126,7 @@ export const projects = [
   "demo": null
 },
 {
-  "id": 5,
+  "id": 6,
   "title": "Used Car Price Analysis & Prediction",
   "subtitle": "Python · Scikit-Learn · EDA · Regression Modelling",
   "category": ["Python", "Machine Learning", "Visualization"],
